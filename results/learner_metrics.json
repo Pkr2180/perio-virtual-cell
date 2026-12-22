@@ -1,0 +1,31 @@
+{
+ "val_rows": 9600,
+ "nll_per_row": -1.4526267051696777,
+ "class_accuracy": 0.6947916746139526,
+ "r2": {
+  "regen_frac": 0.4540780186653137,
+  "Fd": 0.7072445154190063
+ },
+ "coverage_90pct_interval": {
+  "regen_frac": 0.9278125166893005,
+  "Fd": 0.8980208039283752
+ },
+ "mean_epistemic_sd": {
+  "regen_frac": 0.00943113025277853,
+  "Fd": 0.003036252222955227
+ },
+ "q4_mineral_vs_regeneration": {
+  "n_mineral_without_regeneration": 2411,
+  "mean_predicted_regen_frac_on_probe": 0.2322206199169159,
+  "mean_prob_regeneration_class_on_probe": 0.3580109477043152,
+  "mean_prob_regeneration_class_on_true_regeneration": 0.6865720748901367
+ },
+ "convergence": {
+  "epochs": 100,
+  "members": 5,
+  "val_loss_mean_epochs_81_90": -2.522797908782959,
+  "val_loss_mean_epochs_91_100": -2.521431245803833,
+  "relative_change": 0.0005417251117768291
+ },
+ "seconds": 4232.1
+}

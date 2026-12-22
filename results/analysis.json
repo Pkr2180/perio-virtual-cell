@@ -1,0 +1,1047 @@
+{
+ "developmental_contrast": {
+  "share_regenerating": {
+   "development": 0.6933333333333334,
+   "chronic": 0.36333333333333334
+  },
+  "day14_standardised_difference_chronic_minus_development": {
+   "m": 15.71,
+   "I": 11.14,
+   "X": 8.44,
+   "Ep": 4.56,
+   "Cb": -1.56,
+   "Cm": -1.16,
+   "S": 0.64,
+   "F": 0.49,
+   "Ob": -0.41,
+   "Bn": -0.36,
+   "Fd": 0.19,
+   "Fi": -0.02
+  }
+ },
+ "divergence": {
+  "A_intrinsic": {
+   "n": 600,
+   "share_regenerating": 0.2683333333333333,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.96,
+     "top_variables": [
+      [
+       "S",
+       3.33
+      ],
+      [
+       "Fi",
+       1.02
+      ],
+      [
+       "Ob",
+       -0.86
+      ],
+      [
+       "Cm",
+       0.5
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.973,
+     "top_variables": [
+      [
+       "S",
+       3.43
+      ],
+      [
+       "Fi",
+       1.19
+      ],
+      [
+       "Ep",
+       -0.79
+      ],
+      [
+       "Cm",
+       0.56
+      ]
+     ]
+    },
+    {
+     "day": 14,
+     "cv_auroc": 0.977,
+     "top_variables": [
+      [
+       "S",
+       2.99
+      ],
+      [
+       "Fi",
+       1.37
+      ],
+      [
+       "Ep",
+       -1.01
+      ],
+      [
+       "Cm",
+       0.66
+      ]
+     ]
+    },
+    {
+     "day": 21,
+     "cv_auroc": 0.977,
+     "top_variables": [
+      [
+       "S",
+       2.39
+      ],
+      [
+       "Fi",
+       1.43
+      ],
+      [
+       "Ep",
+       -1.02
+      ],
+      [
+       "Cm",
+       0.83
+      ]
+     ]
+    },
+    {
+     "day": 30,
+     "cv_auroc": 0.981,
+     "top_variables": [
+      [
+       "S",
+       1.78
+      ],
+      [
+       "Fi",
+       1.7
+      ],
+      [
+       "Ep",
+       -1.18
+      ],
+      [
+       "Cm",
+       0.96
+      ]
+     ]
+    },
+    {
+     "day": 45,
+     "cv_auroc": 0.983,
+     "top_variables": [
+      [
+       "Fi",
+       1.92
+      ],
+      [
+       "Ep",
+       -1.12
+      ],
+      [
+       "S",
+       1.08
+      ],
+      [
+       "Bn",
+       1.04
+      ]
+     ]
+    },
+    {
+     "day": 60,
+     "cv_auroc": 0.987,
+     "top_variables": [
+      [
+       "Fi",
+       2.02
+      ],
+      [
+       "Ep",
+       -1.62
+      ],
+      [
+       "Bn",
+       1.28
+      ],
+      [
+       "Cm",
+       0.98
+      ]
+     ]
+    },
+    {
+     "day": 90,
+     "cv_auroc": 0.988,
+     "top_variables": [
+      [
+       "Fi",
+       2.16
+      ],
+      [
+       "Ep",
+       -1.82
+      ],
+      [
+       "Bn",
+       1.52
+      ],
+      [
+       "Cm",
+       0.94
+      ]
+     ]
+    },
+    {
+     "day": 120,
+     "cv_auroc": 0.989,
+     "top_variables": [
+      [
+       "Fi",
+       2.12
+      ],
+      [
+       "Ep",
+       -1.73
+      ],
+      [
+       "Bn",
+       1.69
+      ],
+      [
+       "Cm",
+       0.94
+      ]
+     ]
+    }
+   ],
+   "divergence_day_auroc_0.80": 3,
+   "variables_at_divergence": [
+    [
+     "S",
+     3.33
+    ],
+    [
+     "Fi",
+     1.02
+    ],
+    [
+     "Ob",
+     -0.86
+    ],
+    [
+     "Cm",
+     0.5
+    ]
+   ]
+  },
+  "B_environment": {
+   "n": 600,
+   "share_regenerating": 0.3466666666666667,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.964,
+     "top_variables": [
+      [
+       "S",
+       3.25
+      ],
+      [
+       "F",
+       -1.09
+      ],
+      [
+       "Fi",
+       0.97
+      ],
+      [
+       "Ob",
+       -0.81
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.97,
+     "top_variables": [
+      [
+       "S",
+       3.11
+      ],
+      [
+       "F",
+       -1.18
+      ],
+      [
+       "Fi",
+       1.15
+      ],
+      [
+       "Cm",
+       0.75
+      ]
+     ]
+    },
+    {
+     "day": 14,
+     "cv_auroc": 0.975,
+     "top_variables": [
+      [
+       "S",
+       2.23
+      ],
+      [
+       "F",
+       -1.59
+      ],
+      [
+       "Fi",
+       1.55
+      ],
+      [
+       "Cm",
+       1.29
+      ]
+     ]
+    },
+    {
+     "day": 21,
+     "cv_auroc": 0.98,
+     "top_variables": [
+      [
+       "S",
+       1.83
+      ],
+      [
+       "Fi",
+       1.75
+      ],
+      [
+       "F",
+       -1.73
+      ],
+      [
+       "Cm",
+       1.71
+      ]
+     ]
+    },
+    {
+     "day": 30,
+     "cv_auroc": 0.981,
+     "top_variables": [
+      [
+       "Cm",
+       1.92
+      ],
+      [
+       "Fi",
+       1.73
+      ],
+      [
+       "F",
+       -1.19
+      ],
+      [
+       "S",
+       1.14
+      ]
+     ]
+    },
+    {
+     "day": 45,
+     "cv_auroc": 0.983,
+     "top_variables": [
+      [
+       "Cm",
+       2.01
+      ],
+      [
+       "Fi",
+       1.66
+      ],
+      [
+       "Bn",
+       1.12
+      ],
+      [
+       "Cb",
+       0.86
+      ]
+     ]
+    },
+    {
+     "day": 60,
+     "cv_auroc": 0.984,
+     "top_variables": [
+      [
+       "Cm",
+       2.01
+      ],
+      [
+       "Fi",
+       1.6
+      ],
+      [
+       "Bn",
+       1.24
+      ],
+      [
+       "Ep",
+       -0.86
+      ]
+     ]
+    },
+    {
+     "day": 90,
+     "cv_auroc": 0.985,
+     "top_variables": [
+      [
+       "Cm",
+       2.07
+      ],
+      [
+       "Fi",
+       1.54
+      ],
+      [
+       "Bn",
+       1.37
+      ],
+      [
+       "Ep",
+       -0.85
+      ]
+     ]
+    },
+    {
+     "day": 120,
+     "cv_auroc": 0.986,
+     "top_variables": [
+      [
+       "Cm",
+       2.07
+      ],
+      [
+       "Bn",
+       1.47
+      ],
+      [
+       "Fi",
+       1.43
+      ],
+      [
+       "Cb",
+       0.8
+      ]
+     ]
+    }
+   ],
+   "divergence_day_auroc_0.80": 3,
+   "variables_at_divergence": [
+    [
+     "S",
+     3.25
+    ],
+    [
+     "F",
+     -1.09
+    ],
+    [
+     "Fi",
+     0.97
+    ],
+    [
+     "Ob",
+     -0.81
+    ]
+   ]
+  },
+  "C_coordination": {
+   "n": 600,
+   "share_regenerating": 0.3983333333333333,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.902,
+     "top_variables": [
+      [
+       "S",
+       1.49
+      ],
+      [
+       "Cm",
+       1.17
+      ],
+      [
+       "Ob",
+       -1.03
+      ],
+      [
+       "F",
+       -0.51
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.939,
+     "top_variables": [
+      [
+       "S",
+       1.84
+      ],
+      [
+       "Cm",
+       1.35
+      ],
+      [
+       "Ob",
+       -1.31
+      ],
+      [
+       "Cb",
+       1.25
+      ]
+     ]
+    },
+    {
+     "day": 14,
+     "cv_auroc": 0.978,
+     "top_variables": [
+      [
+       "Cm",
+       2.46
+      ],
+      [
+       "Cb",
+       1.94
+      ],
+      [
+       "S",
+       1.89
+      ],
+      [
+       "Ob",
+       -1.45
+      ]
+     ]
+    },
+    {
+     "day": 21,
+     "cv_auroc": 0.99,
+     "top_variables": [
+      [
+       "Cm",
+       3.24
+      ],
+      [
+       "S",
+       1.78
+      ],
+      [
+       "Cb",
+       1.64
+      ],
+      [
+       "Ob",
+       -1.02
+      ]
+     ]
+    },
+    {
+     "day": 30,
+     "cv_auroc": 0.992,
+     "top_variables": [
+      [
+       "Cm",
+       3.54
+      ],
+      [
+       "Cb",
+       1.49
+      ],
+      [
+       "S",
+       1.39
+      ],
+      [
+       "Fi",
+       1.26
+      ]
+     ]
+    },
+    {
+     "day": 45,
+     "cv_auroc": 0.992,
+     "top_variables": [
+      [
+       "Cm",
+       3.48
+      ],
+      [
+       "Fi",
+       1.37
+      ],
+      [
+       "Cb",
+       1.37
+      ],
+      [
+       "S",
+       0.89
+      ]
+     ]
+    },
+    {
+     "day": 60,
+     "cv_auroc": 0.992,
+     "top_variables": [
+      [
+       "Cm",
+       3.4
+      ],
+      [
+       "Cb",
+       1.36
+      ],
+      [
+       "Fi",
+       1.27
+      ],
+      [
+       "Fd",
+       -0.63
+      ]
+     ]
+    },
+    {
+     "day": 90,
+     "cv_auroc": 0.993,
+     "top_variables": [
+      [
+       "Cm",
+       3.38
+      ],
+      [
+       "Cb",
+       1.38
+      ],
+      [
+       "Fi",
+       1.23
+      ],
+      [
+       "Fd",
+       -0.66
+      ]
+     ]
+    },
+    {
+     "day": 120,
+     "cv_auroc": 0.993,
+     "top_variables": [
+      [
+       "Cm",
+       3.32
+      ],
+      [
+       "Cb",
+       1.43
+      ],
+      [
+       "Fi",
+       1.19
+      ],
+      [
+       "Fd",
+       -0.79
+      ]
+     ]
+    }
+   ],
+   "divergence_day_auroc_0.80": 3,
+   "variables_at_divergence": [
+    [
+     "S",
+     1.49
+    ],
+    [
+     "Cm",
+     1.17
+    ],
+    [
+     "Ob",
+     -1.03
+    ],
+    [
+     "F",
+     -0.51
+    ]
+   ]
+  }
+ },
+ "hysteresis": {
+  "A_intrinsic": {
+   "n_repair_at_day120": 203,
+   "late_inflammation_removed_only": {
+    "converted_to_regeneration": 0.29064039408866993,
+    "mean_regen_frac_day240_in_repaired": 0.1724137931034483
+   },
+   "late_naive_progenitors": {
+    "converted_to_regeneration": 0.4236453201970443,
+    "mean_regen_frac_day240_in_repaired": 0.2512315270935961
+   },
+   "late_naive_matrix": {
+    "converted_to_regeneration": 0.29064039408866993,
+    "mean_regen_frac_day240_in_repaired": 0.1720032840722496
+   },
+   "late_developmental_cue": {
+    "converted_to_regeneration": 0.29064039408866993,
+    "mean_regen_frac_day240_in_repaired": 0.1724137931034483
+   },
+   "late_epithelial_barrier": {
+    "converted_to_regeneration": 0.4482758620689655,
+    "mean_regen_frac_day240_in_repaired": 0.25164203612479474
+   },
+   "early_naive_progenitors": {
+    "share_regenerating": 0.8866666666666667
+   },
+   "early_naive_matrix": {
+    "share_regenerating": 0.3333333333333333
+   },
+   "early_developmental_cue": {
+    "share_regenerating": 0.3233333333333333
+   },
+   "early_epithelial_barrier": {
+    "share_regenerating": 0.4
+   }
+  },
+  "B_environment": {
+   "n_repair_at_day120": 187,
+   "late_inflammation_removed_only": {
+    "converted_to_regeneration": 0.4117647058823529,
+    "mean_regen_frac_day240_in_repaired": 0.19518716577540107
+   },
+   "late_naive_progenitors": {
+    "converted_to_regeneration": 0.5668449197860963,
+    "mean_regen_frac_day240_in_repaired": 0.3003565062388592
+   },
+   "late_naive_matrix": {
+    "converted_to_regeneration": 0.4117647058823529,
+    "mean_regen_frac_day240_in_repaired": 0.19563279857397503
+   },
+   "late_developmental_cue": {
+    "converted_to_regeneration": 0.4117647058823529,
+    "mean_regen_frac_day240_in_repaired": 0.19518716577540107
+   },
+   "late_epithelial_barrier": {
+    "converted_to_regeneration": 0.48663101604278075,
+    "mean_regen_frac_day240_in_repaired": 0.2820855614973262
+   },
+   "early_naive_progenitors": {
+    "share_regenerating": 0.4766666666666667
+   },
+   "early_naive_matrix": {
+    "share_regenerating": 0.64
+   },
+   "early_developmental_cue": {
+    "share_regenerating": 0.37666666666666665
+   },
+   "early_epithelial_barrier": {
+    "share_regenerating": 0.43666666666666665
+   }
+  },
+  "C_coordination": {
+   "n_repair_at_day120": 165,
+   "late_inflammation_removed_only": {
+    "converted_to_regeneration": 0.3878787878787879,
+    "mean_regen_frac_day240_in_repaired": 0.21464646464646464
+   },
+   "late_naive_progenitors": {
+    "converted_to_regeneration": 0.6181818181818182,
+    "mean_regen_frac_day240_in_repaired": 0.31868686868686874
+   },
+   "late_naive_matrix": {
+    "converted_to_regeneration": 0.3878787878787879,
+    "mean_regen_frac_day240_in_repaired": 0.21464646464646464
+   },
+   "late_developmental_cue": {
+    "converted_to_regeneration": 0.3878787878787879,
+    "mean_regen_frac_day240_in_repaired": 0.21464646464646464
+   },
+   "late_epithelial_barrier": {
+    "converted_to_regeneration": 0.5757575757575758,
+    "mean_regen_frac_day240_in_repaired": 0.3242424242424242
+   },
+   "early_naive_progenitors": {
+    "share_regenerating": 0.4866666666666667
+   },
+   "early_naive_matrix": {
+    "share_regenerating": 0.46
+   },
+   "early_developmental_cue": {
+    "share_regenerating": 0.72
+   },
+   "early_epithelial_barrier": {
+    "share_regenerating": 0.5466666666666666
+   }
+  }
+ },
+ "sweeps": {
+  "residual_inflammation_days": {
+   "A_intrinsic": {
+    "0": 0.44,
+    "7": 0.38,
+    "14": 0.335,
+    "30": 0.28,
+    "60": 0.105
+   },
+   "B_environment": {
+    "0": 0.435,
+    "7": 0.41,
+    "14": 0.38,
+    "30": 0.32,
+    "60": 0.16
+   },
+   "C_coordination": {
+    "0": 0.76,
+    "7": 0.745,
+    "14": 0.61,
+    "30": 0.375,
+    "60": 0.28
+   }
+  },
+  "history_days": {
+   "A_intrinsic": {
+    "0": 0.76,
+    "30": 0.635,
+    "60": 0.475,
+    "120": 0.28,
+    "240": 0.05
+   },
+   "B_environment": {
+    "0": 0.765,
+    "30": 0.7,
+    "60": 0.535,
+    "120": 0.32,
+    "240": 0.195
+   },
+   "C_coordination": {
+    "0": 0.545,
+    "30": 0.4,
+    "60": 0.395,
+    "120": 0.375,
+    "240": 0.34
+   }
+  }
+ },
+ "ablations": {
+  "A_intrinsic": {
+   "full_model": {
+    "share_regenerating": 0.283,
+    "mean_regen_frac": 0.158
+   },
+   "no_memory": {
+    "share_regenerating": 0.23,
+    "mean_regen_frac": 0.152
+   },
+   "no_matrix": {
+    "share_regenerating": 0.29,
+    "mean_regen_frac": 0.165
+   },
+   "no_timing": {
+    "share_regenerating": 0.283,
+    "mean_regen_frac": 0.158
+   },
+   "no_spatial": {
+    "share_regenerating": 0.003,
+    "mean_regen_frac": 0.002
+   }
+  },
+  "B_environment": {
+   "full_model": {
+    "share_regenerating": 0.363,
+    "mean_regen_frac": 0.221
+   },
+   "no_memory": {
+    "share_regenerating": 0.363,
+    "mean_regen_frac": 0.221
+   },
+   "no_matrix": {
+    "share_regenerating": 0.683,
+    "mean_regen_frac": 0.45
+   },
+   "no_timing": {
+    "share_regenerating": 0.363,
+    "mean_regen_frac": 0.221
+   },
+   "no_spatial": {
+    "share_regenerating": 0.01,
+    "mean_regen_frac": 0.006
+   }
+  },
+  "C_coordination": {
+   "full_model": {
+    "share_regenerating": 0.4,
+    "mean_regen_frac": 0.231
+   },
+   "no_memory": {
+    "share_regenerating": 0.4,
+    "mean_regen_frac": 0.231
+   },
+   "no_matrix": {
+    "share_regenerating": 0.417,
+    "mean_regen_frac": 0.24
+   },
+   "no_timing": {
+    "share_regenerating": 0.68,
+    "mean_regen_frac": 0.438
+   },
+   "no_spatial": {
+    "share_regenerating": 0.073,
+    "mean_regen_frac": 0.039
+   }
+  }
+ },
+ "sensitivity": {
+  "A_intrinsic": {
+   "top_prcc": [
+    [
+     "gS",
+     0.791
+    ],
+    [
+     "kF",
+     -0.65
+    ],
+    [
+     "thA",
+     -0.384
+    ],
+    [
+     "vEp",
+     -0.286
+    ],
+    [
+     "kCm",
+     0.259
+    ],
+    [
+     "kBn",
+     0.239
+    ]
+   ]
+  },
+  "B_environment": {
+   "top_prcc": [
+    [
+     "kF",
+     -0.709
+    ],
+    [
+     "gS",
+     0.664
+    ],
+    [
+     "kX",
+     -0.417
+    ],
+    [
+     "thB",
+     -0.409
+    ],
+    [
+     "kCm",
+     0.309
+    ],
+    [
+     "kBn",
+     0.29
+    ]
+   ]
+  },
+  "C_coordination": {
+   "top_prcc": [
+    [
+     "thC",
+     -0.7
+    ],
+    [
+     "gS",
+     0.631
+    ],
+    [
+     "kOb",
+     -0.593
+    ],
+    [
+     "kCm",
+     0.53
+    ],
+    [
+     "kF",
+     -0.487
+    ],
+    [
+     "kCb",
+     0.414
+    ]
+   ]
+  }
+ },
+ "real_data_check": {
+  "dataset": "PXD055817 rat PDL 3 healthy vs 5 periodontitis; no protein passes FDR 0.05",
+  "modules": {
+   "inflammation": {
+    "real_mean_log2fc": 0.86,
+    "real_call": "up",
+    "n_markers": 6,
+    "simulator": "up (I > 0 throughout history)"
+   },
+   "ligament_identity": {
+    "real_mean_log2fc": 0.061,
+    "real_call": "no clear change",
+    "n_markers": 8,
+    "simulator": "fibroblast density unchanged in intact PDL"
+   },
+   "collagen_matrix": {
+    "real_mean_log2fc": 0.296,
+    "real_call": "up",
+    "n_markers": 7,
+    "simulator": "crosslinking X up to mean 0.62"
+   },
+   "mineral_bone_cementum": {
+    "real_mean_log2fc": 0.125,
+    "real_call": "no clear change",
+    "n_markers": 2,
+    "simulator": "not changed in intact PDL"
+   },
+   "fibrosis_myofibroblast": {
+    "real_mean_log2fc": -0.073,
+    "real_call": "no clear change",
+    "n_markers": 4,
+    "simulator": "not modelled as cell abundance (X is crosslinking)"
+   },
+   "remodelling_proteases": {
+    "real_mean_log2fc": -0.123,
+    "real_call": "no clear change",
+    "n_markers": 1,
+    "simulator": "not modelled"
+   }
+  },
+  "interpretation_rule": "|mean log2FC| < 0.25 = no clear change; component check only, cannot rank families"
+ },
+ "sim_sha256_training_data": "ef731c2ab8e8057a892326329da4f728ead8a94f84801de583764423e5250048",
+ "sim_sha256_analysis": "4761e24fc5e1fd647519c97ce50b0af0b481443a7595577aa562454abce474ef",
+ "sim_change_note": "after training data: post-hoc developmental cue (hysteresis test only) fixed; training/KT code paths unchanged"
+}

@@ -1,0 +1,511 @@
+developmental_contrast done 4 s
+divergence done 19 s
+hysteresis done 106 s
+sweeps done 153 s
+ablations done 183 s
+sensitivity done 199 s
+real_data_check done 199 s
+{
+ "developmental_contrast": {
+  "share_regenerating": {
+   "development": 0.6933333333333334,
+   "chronic": 0.36333333333333334
+  },
+  "day14_standardised_difference_chronic_minus_development": {
+   "m": 15.71,
+   "I": 11.14,
+   "X": 8.44,
+   "Ep": 4.56,
+   "Cb": -1.56,
+   "Cm": -1.16,
+   "S": 0.64,
+   "F": 0.49,
+   "Ob": -0.41,
+   "Bn": -0.36,
+   "Fd": 0.19,
+   "Fi": -0.02
+  }
+ },
+ "divergence": {
+  "A_intrinsic": {
+   "n": 600,
+   "share_regenerating": 0.2683333333333333,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.96,
+     "top_variables": [
+      [
+       "S",
+       3.33
+      ],
+      [
+       "Fi",
+       1.02
+      ],
+      [
+       "Ob",
+       -0.86
+      ],
+      [
+       "Cm",
+       0.5
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.973,
+     "top_variables": [
+      [
+       "S",
+       3.43
+      ],
+      [
+       "Fi",
+       1.19
+      ],
+      [
+       "Ep",
+       -0.79
+      ],
+      [
+       "Cm",
+       0.56
+      ]
+     ]
+    },
+    {
+     "day": 14,
+     "cv_auroc": 0.977,
+     "top_variables": [
+      [
+       "S",
+       2.99
+      ],
+      [
+       "Fi",
+       1.37
+      ],
+      [
+       "Ep",
+       -1.01
+      ],
+      [
+       "Cm",
+       0.66
+      ]
+     ]
+    },
+    {
+     "day": 21,
+     "cv_auroc": 0.977,
+     "top_variables": [
+      [
+       "S",
+       2.39
+      ],
+      [
+       "Fi",
+       1.43
+      ],
+      [
+       "Ep",
+       -1.02
+      ],
+      [
+       "Cm",
+       0.83
+      ]
+     ]
+    },
+    {
+     "day": 30,
+     "cv_auroc": 0.981,
+     "top_variables": [
+      [
+       "S",
+       1.78
+      ],
+      [
+       "Fi",
+       1.7
+      ],
+      [
+       "Ep",
+       -1.18
+      ],
+      [
+       "Cm",
+       0.96
+      ]
+     ]
+    },
+    {
+     "day": 45,
+     "cv_auroc": 0.983,
+     "top_variables": [
+      [
+       "Fi",
+       1.92
+      ],
+      [
+       "Ep",
+       -1.12
+      ],
+      [
+       "S",
+       1.08
+      ],
+      [
+       "Bn",
+       1.04
+      ]
+     ]
+    },
+    {
+     "day": 60,
+     "cv_auroc": 0.987,
+     "top_variables": [
+      [
+       "Fi",
+       2.02
+      ],
+      [
+       "Ep",
+       -1.62
+      ],
+      [
+       "Bn",
+       1.28
+      ],
+      [
+       "Cm",
+       0.98
+      ]
+     ]
+    },
+    {
+     "day": 90,
+     "cv_auroc": 0.988,
+     "top_variables": [
+      [
+       "Fi",
+       2.16
+      ],
+      [
+       "Ep",
+       -1.82
+      ],
+      [
+       "Bn",
+       1.52
+      ],
+      [
+       "Cm",
+       0.94
+      ]
+     ]
+    },
+    {
+     "day": 120,
+     "cv_auroc": 0.989,
+     "top_variables": [
+      [
+       "Fi",
+       2.12
+      ],
+      [
+       "Ep",
+       -1.73
+      ],
+      [
+       "Bn",
+       1.69
+      ],
+      [
+       "Cm",
+       0.94
+      ]
+     ]
+    }
+   ],
+   "divergence_day_auroc_0.80": 3,
+   "variables_at_divergence": [
+    [
+     "S",
+     3.33
+    ],
+    [
+     "Fi",
+     1.02
+    ],
+    [
+     "Ob",
+     -0.86
+    ],
+    [
+     "Cm",
+     0.5
+    ]
+   ]
+  },
+  "B_environment": {
+   "n": 600,
+   "share_regenerating": 0.3466666666666667,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.964,
+     "top_variables": [
+      [
+       "S",
+       3.25
+      ],
+      [
+       "F",
+       -1.09
+      ],
+      [
+       "Fi",
+       0.97
+      ],
+      [
+       "Ob",
+       -0.81
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.97,
+     "top_variables": [
+      [
+       "S",
+       3.11
+      ],
+      [
+       "F",
+       -1.18
+      ],
+      [
+       "Fi",
+       1.15
+      ],
+      [
+       "Cm",
+       0.75
+      ]
+     ]
+    },
+    {
+     "day": 14,
+     "cv_auroc": 0.975,
+     "top_variables": [
+      [
+       "S",
+       2.23
+      ],
+      [
+       "F",
+       -1.59
+      ],
+      [
+       "Fi",
+       1.55
+      ],
+      [
+       "Cm",
+       1.29
+      ]
+     ]
+    },
+    {
+     "day": 21,
+     "cv_auroc": 0.98,
+     "top_variables": [
+      [
+       "S",
+       1.83
+      ],
+      [
+       "Fi",
+       1.75
+      ],
+      [
+       "F",
+       -1.73
+      ],
+      [
+       "Cm",
+       1.71
+      ]
+     ]
+    },
+    {
+     "day": 30,
+     "cv_auroc": 0.981,
+     "top_variables": [
+      [
+       "Cm",
+       1.92
+      ],
+      [
+       "Fi",
+       1.73
+      ],
+      [
+       "F",
+       -1.19
+      ],
+      [
+       "S",
+       1.14
+      ]
+     ]
+    },
+    {
+     "day": 45,
+     "cv_auroc": 0.983,
+     "top_variables": [
+      [
+       "Cm",
+       2.01
+      ],
+      [
+       "Fi",
+       1.66
+      ],
+      [
+       "Bn",
+       1.12
+      ],
+      [
+       "Cb",
+       0.86
+      ]
+     ]
+    },
+    {
+     "day": 60,
+     "cv_auroc": 0.984,
+     "top_variables": [
+      [
+       "Cm",
+       2.01
+      ],
+      [
+       "Fi",
+       1.6
+      ],
+      [
+       "Bn",
+       1.24
+      ],
+      [
+       "Ep",
+       -0.86
+      ]
+     ]
+    },
+    {
+     "day": 90,
+     "cv_auroc": 0.985,
+     "top_variables": [
+      [
+       "Cm",
+       2.07
+      ],
+      [
+       "Fi",
+       1.54
+      ],
+      [
+       "Bn",
+       1.37
+      ],
+      [
+       "Ep",
+       -0.85
+      ]
+     ]
+    },
+    {
+     "day": 120,
+     "cv_auroc": 0.986,
+     "top_variables": [
+      [
+       "Cm",
+       2.07
+      ],
+      [
+       "Bn",
+       1.47
+      ],
+      [
+       "Fi",
+       1.43
+      ],
+      [
+       "Cb",
+       0.8
+      ]
+     ]
+    }
+   ],
+   "divergence_day_auroc_0.80": 3,
+   "variables_at_divergence": [
+    [
+     "S",
+     3.25
+    ],
+    [
+     "F",
+     -1.09
+    ],
+    [
+     "Fi",
+     0.97
+    ],
+    [
+     "Ob",
+     -0.81
+    ]
+   ]
+  },
+  "C_coordination": {
+   "n": 600,
+   "share_regenerating": 0.3983333333333333,
+   "by_day": [
+    {
+     "day": 3,
+     "cv_auroc": 0.902,
+     "top_variables": [
+      [
+       "S",
+       1.49
+      ],
+      [
+       "Cm",
+       1.17
+      ],
+      [
+       "Ob",
+       -1.03
+      ],
+      [
+       "F",
+       -0.51
+      ]
+     ]
+    },
+    {
+     "day": 7,
+     "cv_auroc": 0.939,
+     "top_variables": [
+      [
+       "S",
+       1.84
+      ],
+      [
+     

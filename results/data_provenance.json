@@ -1,0 +1,67 @@
+{
+ "manifest": "D:\\virtual cell\\data\\manifest.jsonl",
+ "not_retrievable": [
+  "PXD031905",
+  "PXD030430"
+ ],
+ "parsed": [
+  "PXD055817"
+ ],
+ "accessions": {
+  "PXD000420": {
+   "files": 43,
+   "bytes": 4229144179,
+   "gigabytes": 4.23,
+   "all_size_verified": true,
+   "extensions": [
+    ".msf",
+    ".tsv"
+   ],
+   "annotation_only": false
+  },
+  "PXD013379": {
+   "files": 1,
+   "bytes": 5155769,
+   "gigabytes": 0.01,
+   "all_size_verified": true,
+   "extensions": [
+    ".gz"
+   ],
+   "annotation_only": false
+  },
+  "PXD020908": {
+   "files": 1,
+   "bytes": 25225,
+   "gigabytes": 0.0,
+   "all_size_verified": true,
+   "extensions": [
+    ".tsv"
+   ],
+   "annotation_only": true
+  },
+  "PXD055817": {
+   "files": 3,
+   "bytes": 4101593,
+   "gigabytes": 0.0,
+   "all_size_verified": true,
+   "extensions": [
+    ".docx",
+    ".tsv",
+    ".xlsx"
+   ],
+   "annotation_only": false
+  },
+  "PXD074161": {
+   "files": 1,
+   "bytes": 13291,
+   "gigabytes": 0.0,
+   "all_size_verified": true,
+   "extensions": [
+    ".tsv"
+   ],
+   "annotation_only": true
+  }
+ },
+ "total_files": 49,
+ "all_size_verified": true
+}

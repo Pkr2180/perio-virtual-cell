@@ -1,0 +1,6 @@
+{
+ "file": "src/observer.py",
+ "sha256": "3954600066722987e67c1a7dda747536da875aed555db904662e8f68e626dd79",
+ "locked_at": "2026-12-15T10:02:15",
+ "note": "locked while learner ensemble was training; before any learner prediction was passed to the observer"
+}

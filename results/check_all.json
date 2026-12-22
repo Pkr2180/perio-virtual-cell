@@ -1,0 +1,67 @@
+{
+ "A_locks": {
+  "PREREG_v2.md": {
+   "locked": "22a026b84bc3f576",
+   "current": "22a026b84bc3f576",
+   "match": true
+  },
+  "src/v2/observer2.py": {
+   "locked": "b08eec4e3b56143c",
+   "current": "b08eec4e3b56143c",
+   "match": true
+  },
+  "src/observer.py": {
+   "locked": "3954600066722987",
+   "current": "3954600066722987",
+   "match": true
+  },
+  "src/v2/sim2.py vs v2 training data": {
+   "match": true
+  },
+  "v2 data used locked prereg": {
+   "match": true
+  },
+  "src/sim.py vs v1 training data": {
+   "match": false,
+   "note": "expected mismatch: post-T developmental-cue path edited after data generation (hysteresis test only; recorded in analysis.json)"
+  },
+  "src/sim.py vs analysis run": {
+   "match": true
+  }
+ },
+ "B_rerun_v2_killtests": {
+  "rerun_folder": "F:\\cache\\tmp\\claude\\s\\250657049915\\scratchpad\\kt2_rerun",
+  "identical": true,
+  "n_differences": 0,
+  "first": []
+ },
+ "C_numbers": {
+  "report/MANUSCRIPT.md": {
+   "numbers_found": 318,
+   "unmatched_count": 6,
+   "unmatched": [
+    "10,11",
+    "21,22",
+    "23,35",
+    "39,40",
+    "41,42",
+    "43,44"
+   ]
+  },
+  "report/SUPPLEMENT.md": {
+   "numbers_found": 240,
+   "unmatched_count": 0,
+   "unmatched": []
+  },
+  "report/REPORT.md": {
+   "numbers_found": 269,
+   "unmatched_count": 0,
+   "unmatched": []
+  }
+ },
+ "D_references": {
+  "n": 46,
+  "all_ok": true,
+  "failed": []
+ }
+}

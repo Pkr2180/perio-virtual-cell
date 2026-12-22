@@ -1,0 +1,38 @@
+train.npz 300 / 6000 171 s
+train.npz 600 / 6000 338 s
+train.npz 900 / 6000 506 s
+train.npz 1200 / 6000 678 s
+train.npz 1500 / 6000 875 s
+train.npz 1800 / 6000 1039 s
+train.npz 2100 / 6000 1262 s
+train.npz 2400 / 6000 1479 s
+train.npz 2700 / 6000 1750 s
+train.npz 3000 / 6000 2084 s
+train.npz 3300 / 6000 2362 s
+train.npz 3600 / 6000 2844 s
+train.npz 3900 / 6000 3051 s
+train.npz 4200 / 6000 3311 s
+train.npz 4500 / 6000 3523 s
+train.npz 4800 / 6000 3682 s
+train.npz 5100 / 6000 3831 s
+train.npz 5400 / 6000 4047 s
+train.npz 5700 / 6000 4390 s
+train.npz 6000 / 6000 4816 s
+val.npz 300 / 1200 153 s
+val.npz 600 / 1200 391 s
+val.npz 900 / 1200 623 s
+val.npz 1200 / 1200 992 s
+{
+ "sim2_sha256": "783bbaf17843b64b2c3302a9f2358b551007441f030e2f3d59b82ed698fc6982",
+ "prereg_sha256": "22a026b84bc3f5766b74ef2abbe1ffa45c6fdd67f26e0cb802912e5732f6c82f",
+ "train": {
+  "sites": 6000,
+  "runs": 324000,
+  "seconds": 4817.0
+ },
+ "val": {
+  "sites": 1200,
+  "runs": 64800,
+  "seconds": 992.4
+ }
+}

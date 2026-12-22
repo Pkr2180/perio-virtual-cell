@@ -1,0 +1,194 @@
+{
+ "PXD055817": {
+  "accession": "PXD055817",
+  "species": "Rattus norvegicus",
+  "tissue": "periodontal ligament",
+  "design": "3 healthy vs 5 ligature-periodontitis animals (SDRF)",
+  "file_sha256": "e70e2325aa7ee68028ea0cc50b98a589f795ac8d5873fa50c00acf1e0afb8b7b",
+  "n_proteins_tested": 606,
+  "n_q05": 0,
+  "n_p05": 75,
+  "modules": {
+   "inflammation": {
+    "n_markers_quantified": 6,
+    "markers": [
+     "C3",
+     "CP",
+     "HP",
+     "MPO",
+     "S100A8",
+     "S100A9"
+    ],
+    "mean_log2fc": 0.860013472562643,
+    "n_up_p05": 2,
+    "n_down_p05": 0,
+    "direction": "up"
+   },
+   "ligament_identity": {
+    "n_markers_quantified": 8,
+    "markers": [
+     "ASPN",
+     "COL12A1",
+     "DCN",
+     "FMOD",
+     "LUM",
+     "POSTN",
+     "POSTN",
+     "THBS4"
+    ],
+    "mean_log2fc": 0.06092667604170998,
+    "n_up_p05": 2,
+    "n_down_p05": 1,
+    "direction": "up"
+   },
+   "collagen_matrix": {
+    "n_markers_quantified": 7,
+    "markers": [
+     "COL1A1",
+     "COL1A2",
+     "COL3A1",
+     "COL5A1",
+     "COL5A2",
+     "COL6A1",
+     "COL6A2"
+    ],
+    "mean_log2fc": 0.29649250675624017,
+    "n_up_p05": 1,
+    "n_down_p05": 0,
+    "direction": "up"
+   },
+   "mineral_bone_cementum": {
+    "n_markers_quantified": 2,
+    "markers": [
+     "ALPL",
+     "SPARC"
+    ],
+    "mean_log2fc": 0.12533722680543846,
+    "n_up_p05": 1,
+    "n_down_p05": 0,
+    "direction": "up"
+   },
+   "fibrosis_myofibroblast": {
+    "n_markers_quantified": 4,
+    "markers": [
+     "ACTA2",
+     "ACTA2",
+     "FN1",
+     "VIM"
+    ],
+    "mean_log2fc": -0.07307924556052647,
+    "n_up_p05": 1,
+    "n_down_p05": 0,
+    "direction": "down"
+   },
+   "remodelling_proteases": {
+    "n_markers_quantified": 1,
+    "markers": [
+     "MMP2"
+    ],
+    "mean_log2fc": -0.1229785850696068,
+    "n_up_p05": 0,
+    "n_down_p05": 0,
+    "direction": "down"
+   }
+  }
+ },
+ "sdrf_audit": {
+  "PXD000420": {
+   "rows": 42,
+   "source_names": 14,
+   "characteristics_unique_counts": {
+    "characteristics[organism]": 1,
+    "characteristics[organism part]": 2,
+    "characteristics[cell type]": 1,
+    "characteristics[biological replicate]": 7,
+    "characteristics[sample type]": 1,
+    "characteristics[disease]": 1,
+    "characteristics[ancestry category]": 1,
+    "characteristics[age]": 1,
+    "characteristics[sex]": 1,
+    "characteristics[developmental stage]": 1,
+    "factor value[organism part]": 2
+   },
+   "factor_values": {
+    "factor value[organism part]": [
+     "alveolar bone",
+     "cementum"
+    ]
+   }
+  },
+  "PXD020908": {
+   "rows": 30,
+   "source_names": 3,
+   "characteristics_unique_counts": {
+    "characteristics[organism]": 1,
+    "characteristics[organism part]": 1,
+    "characteristics[cell type]": 1,
+    "characteristics[biological replicate]": 3,
+    "characteristics[pooled sample]": 1,
+    "characteristics[sample type]": 1,
+    "characteristics[disease]": 1,
+    "characteristics[material type]": 1,
+    "characteristics[ancestry category]": 1,
+    "characteristics[age]": 1,
+    "characteristics[sex]": 1,
+    "characteristics[developmental stage]": 1,
+    "characteristics[individual]": 1
+   },
+   "factor_values": {}
+  },
+  "PXD074161": {
+   "rows": 18,
+   "source_names": 6,
+   "characteristics_unique_counts": {
+    "characteristics[organism]": 1,
+    "characteristics[organism part]": 1,
+    "characteristics[organism part].1": 1,
+    "characteristics[cell type]": 1,
+    "characteristics[biological replicate]": 3,
+    "characteristics[sample type]": 1,
+    "characteristics[disease]": 1,
+    "characteristics[material type]": 1,
+    "characteristics[ancestry category]": 1,
+    "characteristics[age]": 1,
+    "characteristics[sex]": 1,
+    "characteristics[developmental stage]": 1,
+    "characteristics[individual]": 3,
+    "factor value[treatment]": 2
+   },
+   "factor_values": {
+    "factor value[treatment]": [
+     "VO-OHpic",
+     "control"
+    ]
+   }
+  },
+  "PXD055817": {
+   "rows": 8,
+   "source_names": 8,
+   "characteristics_unique_counts": {
+    "characteristics[organism]": 1,
+    "characteristics[organism part]": 1,
+    "characteristics[biological replicate]": 5,
+    "characteristics[disease]": 2,
+    "characteristics[material type]": 1,
+    "characteristics[developmental stage]": 1,
+    "characteristics[strain or breed]": 1,
+    "characteristics[sex]": 1,
+    "characteristics[age]": 1,
+    "factor value[disease]": 2
+   },
+   "factor_values": {
+    "factor value[disease]": [
+     "normal",
+     "periodontitis"
+    ]
+   }
+  }
+ },
+ "not_retrievable": {
+  "PXD031905": "not in PRIDE; ProteomeCentral returned no record (checked 2026-12-14)",
+  "PXD030430": "not in PRIDE; ProteomeCentral returned no record (checked 2026-12-14)"
+ },
+ "excluded_by_protocol": "NCBI GEO and mirrors"
+}

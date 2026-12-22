@@ -1,0 +1,172 @@
+{
+ "observer_lock": {
+  "file": "src/observer.py",
+  "sha256": "3954600066722987e67c1a7dda747536da875aed555db904662e8f68e626dd79",
+  "locked_at": "2026-12-15T10:02:15",
+  "note": "locked while learner ensemble was training; before any learner prediction was passed to the observer"
+ },
+ "KT1": {
+  "n": 60,
+  "accuracy_within_4": 0.6333333333333333,
+  "accuracy_any": 0.6333333333333333,
+  "confident_wrong": 0.016666666666666666,
+  "unresolved": 0.35,
+  "mean_comparisons_to_correct(9=never)": 4.983333333333333,
+  "per_family_accuracy": {
+   "A_intrinsic": 0.3,
+   "B_environment": 0.7,
+   "C_coordination": 0.9
+  },
+  "pass_rule": "accuracy_within_4 >= 0.80 (chance 0.33)",
+  "PASS": false
+ },
+ "KT2": {
+  "eig": {
+   "n": 300,
+   "accuracy_within_4": 0.5033333333333333,
+   "accuracy_any": 0.5766666666666667,
+   "confident_wrong": 0.06333333333333334,
+   "unresolved": 0.36,
+   "mean_comparisons_to_correct(9=never)": 5.48
+  },
+  "fixed": {
+   "n": 300,
+   "accuracy_within_4": 0.3333333333333333,
+   "accuracy_any": 0.57,
+   "confident_wrong": 0.05,
+   "unresolved": 0.38,
+   "mean_comparisons_to_correct(9=never)": 6.433333333333334
+  },
+  "random": {
+   "n": 300,
+   "accuracy_within_4": 0.19333333333333333,
+   "accuracy_any": 0.5433333333333333,
+   "confident_wrong": 0.07333333333333333,
+   "unresolved": 0.38333333333333336,
+   "mean_comparisons_to_correct(9=never)": 6.97
+  },
+  "eig_minus_fixed_comparisons": {
+   "mean_diff": -0.9533333333333334,
+   "ci95": [
+    -1.1133333333333333,
+    -0.7866666666666666
+   ]
+  },
+  "eig_minus_fixed_confident_wrong": {
+   "mean_diff": 0.013333333333333334,
+   "ci95": [
+    0.0,
+    0.03
+   ]
+  },
+  "eig_minus_random_comparisons": {
+   "mean_diff": -1.49,
+   "ci95": [
+    -1.7166666666666666,
+    -1.2633333333333334
+   ]
+  },
+  "eig_minus_random_confident_wrong": {
+   "mean_diff": -0.01,
+   "ci95": [
+    -0.03333333333333333,
+    0.01
+   ]
+  },
+  "pass_rule": "fewer comparisons (CI<0 vs both) AND fewer confident-wrong (CI<0 vs both)",
+  "fewer_comparisons_significant": true,
+  "confident_wrong_not_higher": false,
+  "confident_wrong_lower_significant": false,
+  "PASS": false
+ },
+ "KT3": {
+  "post_inflammatory": {
+   "n": 30,
+   "accuracy_within_4": 0.5333333333333333,
+   "accuracy_any": 0.5333333333333333,
+   "confident_wrong": 0.06666666666666667,
+   "unresolved": 0.4,
+   "mean_comparisons_to_correct(9=never)": 5.366666666666666,
+   "in_training_distribution": true
+  },
+  "acute": {
+   "n": 30,
+   "accuracy_within_4": 0.4,
+   "accuracy_any": 0.4,
+   "confident_wrong": 0.03333333333333333,
+   "unresolved": 0.5666666666666667,
+   "mean_comparisons_to_correct(9=never)": 6.166666666666667,
+   "in_training_distribution": true
+  },
+  "ageing": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct(9=never)": 9.0,
+   "in_training_distribution": true
+  },
+  "fibrotic": {
+   "n": 30,
+   "accuracy_within_4": 0.3,
+   "accuracy_any": 0.3,
+   "confident_wrong": 0.06666666666666667,
+   "unresolved": 0.6333333333333333,
+   "mean_comparisons_to_correct(9=never)": 6.8,
+   "in_training_distribution": true
+  },
+  "hypoxia": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct(9=never)": 9.0,
+   "in_training_distribution": true
+  },
+  "combined": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct(9=never)": 9.0,
+   "in_training_distribution": false
+  },
+  "metabolic_dysfunction": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.03333333333333333,
+   "unresolved": 0.9666666666666667,
+   "mean_comparisons_to_correct(9=never)": 9.0,
+   "in_training_distribution": false
+  },
+  "chronic_wide_theta": {
+   "n": 30,
+   "accuracy_within_4": 0.16666666666666666,
+   "accuracy_any": 0.16666666666666666,
+   "confident_wrong": 0.36666666666666664,
+   "unresolved": 0.4666666666666667,
+   "mean_comparisons_to_correct(9=never)": 7.766666666666667,
+   "in_training_distribution": false
+  },
+  "chronic_mixed_A+B_truth": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.6,
+   "unresolved": 0.4,
+   "mean_comparisons_to_correct(9=never)": 9.0,
+   "in_training_distribution": false,
+   "conclusions": {
+    "A_intrinsic": 2,
+    "B_environment": 16,
+    "C_coordination": 0,
+    "unresolved": 12
+   }
+  }
+ },
+ "seconds": 58.5
+}

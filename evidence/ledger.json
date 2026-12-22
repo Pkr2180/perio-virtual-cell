@@ -1,0 +1,642 @@
+[
+ {
+  "id": "M01",
+  "mechanism": "epithelial downgrowth forms long junctional epithelium unless excluded",
+  "link": "epithelium -> LJE",
+  "family": "shared",
+  "query": "\"guided tissue regeneration\" AND \"junctional epithelium\" AND (periodontal OR periodontium)",
+  "pubmed_hits": 62,
+  "top_pmids": [
+   "24570985",
+   "25639287",
+   "9582624"
+  ],
+  "records": {
+   "24570985": {
+    "title": "Regenerative periodontal therapy.",
+    "journal": "Quintessence Int",
+    "year": "2014"
+   },
+   "25639287": {
+    "title": "Cell-to-cell communication--periodontal regeneration.",
+    "journal": "Clin Oral Implants Res",
+    "year": "2015"
+   },
+   "9582624": {
+    "title": "The evolution of clinical periodontal therapy.",
+    "journal": "J Marmara Univ Dent Fac",
+    "year": "1994"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M02",
+  "mechanism": "PDL-derived cells are required for new attachment (cell exclusion principle)",
+  "link": "PDL progenitors -> new attachment",
+  "family": "shared",
+  "query": "\"periodontal ligament\" AND \"new attachment\" AND (Nyman OR Karring OR Melcher)",
+  "pubmed_hits": 16,
+  "top_pmids": [
+   "6964676",
+   "3855871",
+   "7622636"
+  ],
+  "records": {
+   "6964676": {
+    "title": "New attachment following surgical treatment of human periodontal disease.",
+    "journal": "J Clin Periodontol",
+    "year": "1982"
+   },
+   "3855871": {
+    "title": "New attachment formation on teeth with a reduced but healthy periodontal ligament.",
+    "journal": "J Clin Periodontol",
+    "year": "1985"
+   },
+   "7622636": {
+    "title": "New attachment and bone formation in periodontal defects following treatment of submerged roots with guided tissue regeneration.",
+    "journal": "J Clin Periodontol",
+    "year": "1995"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M03",
+  "mechanism": "inflammatory memory persists in tissue stem cells after resolution",
+  "link": "inflammation -> stem-cell memory",
+  "family": "A",
+  "query": "\"inflammatory memory\" AND \"stem cells\"",
+  "pubmed_hits": 44,
+  "top_pmids": [
+   "29045388",
+   "34320411",
+   "30135581"
+  ],
+  "records": {
+   "29045388": {
+    "title": "Inflammatory memory sensitizes skin epithelial stem cells to tissue damage.",
+    "journal": "Nature",
+    "year": "2017"
+   },
+   "34320411": {
+    "title": "Establishment, maintenance, and recall of inflammatory memory.",
+    "journal": "Cell Stem Cell",
+    "year": "2021"
+   },
+   "30135581": {
+    "title": "Allergic inflammatory memory in human respiratory epithelial progenitor cells.",
+    "journal": "Nature",
+    "year": "2018"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M04",
+  "mechanism": "inflammation impairs PDL stem cell osteogenic/cementogenic differentiation",
+  "link": "inflammation -> PDLSC capacity loss",
+  "family": "A",
+  "query": "\"periodontal ligament stem cells\" AND inflammation AND (osteogenic OR differentiation) AND impair*",
+  "pubmed_hits": 63,
+  "top_pmids": [
+   "39788942",
+   "39557134",
+   "40532327"
+  ],
+  "records": {
+   "39788942": {
+    "title": "Adhesive and injectable hydrogel microspheres for NRF2-mediated periodontal bone regeneration.",
+    "journal": "Int J Oral Sci",
+    "year": "2025"
+   },
+   "39557134": {
+    "title": "SIRT3 alleviates mitochondrial dysfunction and senescence in diabetes-associated periodontitis by deacetylating LRPPRC.",
+    "journal": "Free Radic Biol Med",
+    "year": "2025"
+   },
+   "40532327": {
+    "title": "AS2863619 boosts osteogenesis in periodontal ligament stem cells and mitigates inflammatory impairment.",
+    "journal": "Int Immunopharmacol",
+    "year": "2025"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M05",
+  "mechanism": "PDL stem cells from periodontitis show senescence / reduced function",
+  "link": "periodontitis -> PDLSC senescence",
+  "family": "A",
+  "query": "\"periodontal ligament stem cells\" AND senescence AND periodontitis",
+  "pubmed_hits": 88,
+  "top_pmids": [
+   "39657843",
+   "39743213",
+   "39862908"
+  ],
+  "records": {
+   "39657843": {
+    "title": "Spermidine alleviates diabetic periodontitis by reversing human periodontal ligament stem cell senescence via mitophagy.",
+    "journal": "Free Radic Biol Med",
+    "year": "2025"
+   },
+   "39743213": {
+    "title": "Multi-omics approach reveals TGF-\u03b2 signaling-driven senescence in periodontium stem cells.",
+    "journal": "J Adv Res",
+    "year": "2025"
+   },
+   "39862908": {
+    "title": "PIK3R3 regulates differentiation and senescence of periodontal ligament stem cells and mitigates age-related alveolar bone loss by modulating FOXO1 expression.",
+    "journal": "J Adv Res",
+    "year": "2025"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M06",
+  "mechanism": "matrix stiffness directs stem-cell fate via YAP/TAZ",
+  "link": "stiff ECM -> YAP/TAZ -> fibrotic fate",
+  "family": "B",
+  "query": "\"YAP\" AND \"TAZ\" AND \"matrix stiffness\" AND \"mesenchymal stem cells\"",
+  "pubmed_hits": 16,
+  "top_pmids": [
+   "37028404",
+   "31714734",
+   "31663422"
+  ],
+  "records": {
+   "37028404": {
+    "title": "Harnessing matrix stiffness to engineer a bone marrow niche for hematopoietic stem cell rejuvenation.",
+    "journal": "Cell Stem Cell",
+    "year": "2023"
+   },
+   "31714734": {
+    "title": "Volume Adaptation Controls Stem Cell Mechanotransduction.",
+    "journal": "ACS Appl Mater Interfaces",
+    "year": "2019"
+   },
+   "31663422": {
+    "title": "Lineage Commitment, Signaling Pathways, and the Cytoskeleton Systems in Mesenchymal Stem Cells.",
+    "journal": "Tissue Eng Part B Rev",
+    "year": "2020"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M07",
+  "mechanism": "LOX-mediated collagen crosslinking sustains fibrosis",
+  "link": "LOX crosslinks -> persistent fibrosis",
+  "family": "B",
+  "query": "\"lysyl oxidase\" AND crosslinking AND fibrosis",
+  "pubmed_hits": 268,
+  "top_pmids": [
+   "32176358",
+   "19931152",
+   "29732010"
+  ],
+  "records": {
+   "32176358": {
+    "title": "Lysyl Oxidase (LOX) Family Members: Rationale and Their Potential as Therapeutic Targets for Liver Fibrosis.",
+    "journal": "Hepatology",
+    "year": "2020"
+   },
+   "19931152": {
+    "title": "Matrix crosslinking forces tumor progression by enhancing integrin signaling.",
+    "journal": "Cell",
+    "year": "2009"
+   },
+   "29732010": {
+    "title": "Lysyl oxidase family members in urological tumorigenesis and fibrosis.",
+    "journal": "Oncotarget",
+    "year": "2018"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M08",
+  "mechanism": "decellularized ECM scaffolds support periodontal regeneration",
+  "link": "naive matrix -> regeneration",
+  "family": "B",
+  "query": "\"decellularized\" AND \"periodontal ligament\" AND regeneration",
+  "pubmed_hits": 31,
+  "top_pmids": [
+   "31415652",
+   "36418702",
+   "27924607"
+  ],
+  "records": {
+   "31415652": {
+    "title": "Decellularized human periodontal ligament for periodontium regeneration.",
+    "journal": "PLoS One",
+    "year": "2019"
+   },
+   "36418702": {
+    "title": "Fabrication and Characterization of Decellularized Periodontal Ligament Cell Sheet Constructs.",
+    "journal": "Methods Mol Biol",
+    "year": "2023"
+   },
+   "27924607": {
+    "title": "Fabrication and Characterization of Decellularized Periodontal Ligament Cell Sheet Constructs.",
+    "journal": "Methods Mol Biol",
+    "year": "2017"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M09",
+  "mechanism": "enamel matrix derivative promotes cementogenesis / new attachment",
+  "link": "developmental cue -> cementum",
+  "family": "C",
+  "query": "\"enamel matrix derivative\" AND cementum AND regeneration",
+  "pubmed_hits": 106,
+  "top_pmids": [
+   "26987551",
+   "40457946",
+   "38344157"
+  ],
+  "records": {
+   "26987551": {
+    "title": "Twenty\u00a0years of enamel matrix derivative: the past, the present and the future.",
+    "journal": "J Clin Periodontol",
+    "year": "2016"
+   },
+   "40457946": {
+    "title": "30\u2009years of enamel matrix derivative: Mimicking tooth development as a clinical concept.",
+    "journal": "Periodontol 2000",
+    "year": "2025"
+   },
+   "38344157": {
+    "title": "Efficacy of Enamel Matrix Derivative in Periodontal Regeneration Defects: A Systematic Review and Meta-Analysis.",
+    "journal": "Contemp Clin Dent",
+    "year": "2023"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M10",
+  "mechanism": "Hertwig epithelial root sheath and timing of cementoblast differentiation",
+  "link": "HERS -> cementogenesis",
+  "family": "C/development",
+  "query": "\"Hertwig's epithelial root sheath\" AND cementoblast",
+  "pubmed_hits": 71,
+  "top_pmids": [
+   "35912965",
+   "30606270",
+   "32749551"
+  ],
+  "records": {
+   "35912965": {
+    "title": "Hertwig's epithelial root sheath cells show potential for periodontal complex regeneration.",
+    "journal": "J Periodontol",
+    "year": "2023"
+   },
+   "30606270": {
+    "title": "Development of immortalized Hertwig's epithelial root sheath cell lines for cementum and dentin regeneration.",
+    "journal": "Stem Cell Res Ther",
+    "year": "2019"
+   },
+   "32749551": {
+    "title": "Isolation and characterization of dental follicle-derived Hertwig's epithelial root sheath cells.",
+    "journal": "Clin Oral Investig",
+    "year": "2021"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M11",
+  "mechanism": "cementum formation precedes functional fibre insertion (Sharpey fibres)",
+  "link": "cementum -> fibre insertion",
+  "family": "shared",
+  "query": "\"Sharpey\" AND fibers AND cementum AND insertion",
+  "pubmed_hits": 30,
+  "top_pmids": [
+   "31788804",
+   "41310288",
+   "25963390"
+  ],
+  "records": {
+   "31788804": {
+    "title": "Quantitative characterizations of the Sharpey's fibers of rat molars.",
+    "journal": "J Periodontal Res",
+    "year": "2020"
+   },
+   "41310288": {
+    "title": "Bioengineered mPCL scaffolds with LiCl-stimulated hPDLCs cell sheets for enhanced periodontal regeneration.",
+    "journal": "Clin Oral Investig",
+    "year": "2025"
+   },
+   "25963390": {
+    "title": "Mineralization defects in cementum and craniofacial bone from loss of bone sialoprotein.",
+    "journal": "Bone",
+    "year": "2015"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M12",
+  "mechanism": "ENPP1/ANKH/PPi keep the PDL unmineralised; loss causes ankylosis or excess cementum",
+  "link": "PPi -> ligament space",
+  "family": "shared",
+  "query": "(ENPP1 OR ANKH) AND (cementum OR \"periodontal ligament\") AND pyrophosphate",
+  "pubmed_hits": 16,
+  "top_pmids": [
+   "31059863",
+   "33356859",
+   "34142719"
+  ],
+  "records": {
+   "31059863": {
+    "title": "Antagonistic interactions between osterix and pyrophosphate during cementum formation.",
+    "journal": "Bone",
+    "year": "2019"
+   },
+   "33356859": {
+    "title": "Ablation of Pyrophosphate Regulators Promotes Periodontal Regeneration.",
+    "journal": "J Dent Res",
+    "year": "2021"
+   },
+   "34142719": {
+    "title": "Pyrophosphate inhibits periodontal ligament stem cell differentiation and mineralization through MAPK signaling pathways.",
+    "journal": "J Periodontal Res",
+    "year": "2021"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M13",
+  "mechanism": "RANKL from inflamed tissue drives osteoclastic bone resorption in periodontitis",
+  "link": "inflammation -> osteoclasts",
+  "family": "shared",
+  "query": "RANKL AND osteoclast AND periodontitis AND \"bone resorption\"",
+  "pubmed_hits": 498,
+  "top_pmids": [
+   "29655409",
+   "36862360",
+   "32708317"
+  ],
+  "records": {
+   "29655409": {
+    "title": "Orthodontic tooth movement: The biology and clinical implications.",
+    "journal": "Kaohsiung J Med Sci",
+    "year": "2018"
+   },
+   "36862360": {
+    "title": "Osteoimmunology in Periodontitis and Orthodontic Tooth Movement.",
+    "journal": "Curr Osteoporos Rep",
+    "year": "2023"
+   },
+   "32708317": {
+    "title": "Osteocyte-Related Cytokines Regulate Osteoclast Formation and Bone Resorption.",
+    "journal": "Int J Mol Sci",
+    "year": "2020"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M14",
+  "mechanism": "failure of inflammation resolution (resolvins, efferocytosis) in periodontitis",
+  "link": "resolution -> healing",
+  "family": "shared",
+  "query": "(resolvin OR efferocytosis) AND periodontitis AND resolution",
+  "pubmed_hits": 87,
+  "top_pmids": [
+   "36593966",
+   "32885825",
+   "30455459"
+  ],
+  "records": {
+   "36593966": {
+    "title": "SIRT6-regulated macrophage efferocytosis epigenetically controls inflammation resolution of diabetic periodontitis.",
+    "journal": "Theranostics",
+    "year": "2023"
+   },
+   "32885825": {
+    "title": "Specialized pro-resolving mediator network: an update on production and actions.",
+    "journal": "Essays Biochem",
+    "year": "2020"
+   },
+   "30455459": {
+    "title": "DEL-1 promotes macrophage efferocytosis and clearance of inflammation.",
+    "journal": "Nat Immunol",
+    "year": "2019"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M15",
+  "mechanism": "periostin / scleraxis / tenomodulin mark PDL fibroblast identity",
+  "link": "ligament identity markers",
+  "family": "shared",
+  "query": "(periostin OR scleraxis OR tenomodulin) AND \"periodontal ligament\" AND differentiation",
+  "pubmed_hits": 114,
+  "top_pmids": [
+   "30937869",
+   "36546925",
+   "34563662"
+  ],
+  "records": {
+   "30937869": {
+    "title": "Pericytes in the Periodontal Ligament.",
+    "journal": "Adv Exp Med Biol",
+    "year": "2019"
+   },
+   "36546925": {
+    "title": "Wnt/\u03b2-Catenin Signaling Inhibits Osteogenic Differentiation in Human Periodontal Ligament Fibroblasts.",
+    "journal": "Biomimetics (Basel)",
+    "year": "2022"
+   },
+   "34563662": {
+    "title": "Human periodontal ligament stem cells and hormesis: Enhancing cell renewal and cell differentiation.",
+    "journal": "Pharmacol Res",
+    "year": "2021"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M16",
+  "mechanism": "fetal wounds heal scarlessly; adult wounds heal by fibrosis",
+  "link": "developmental context -> scarless healing",
+  "family": "cross-organ",
+  "query": "\"scarless\" AND \"fetal wound healing\"",
+  "pubmed_hits": 94,
+  "top_pmids": [
+   "36351130",
+   "29316315",
+   "25608787"
+  ],
+  "records": {
+   "36351130": {
+    "title": "Fetal Wound Healing.",
+    "journal": "",
+    "year": "2020"
+   },
+   "29316315": {
+    "title": "Scarless wound healing: Transitioning from fetal research to regenerative healing.",
+    "journal": "Wiley Interdiscip Rev Dev Biol",
+    "year": "2018"
+   },
+   "25608787": {
+    "title": "[Scarless fetal wound healing and its mechanism].",
+    "journal": "Zhonghua Shao Shang Za Zhi",
+    "year": "2014"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M17",
+  "mechanism": "tendon-bone interface rarely regenerates its graded attachment",
+  "link": "attachment interface -> repair",
+  "family": "cross-organ",
+  "query": "\"tendon-bone\" AND enthesis AND regeneration AND \"fibrocartilage\"",
+  "pubmed_hits": 50,
+  "top_pmids": [
+   "36297586",
+   "39370691",
+   "40754072"
+  ],
+  "records": {
+   "36297586": {
+    "title": "Topographical and Compositional Gradient Tubular Scaffold for Bone to Tendon Interface Regeneration.",
+    "journal": "Pharmaceutics",
+    "year": "2022"
+   },
+   "39370691": {
+    "title": "Engineered Tendon-Fibrocartilage-Bone Composite With Mechanical Stimulation for Augmentation of Rotator Cuff Repair: A Study Using an In Vivo Canine Model With a 6-Month Follow-up.",
+    "journal": "Am J Sports Med",
+    "year": "2024"
+   },
+   "40754072": {
+    "title": "Gradient hydrogel with bioactive glass for tendon-bone interface regeneration: Enhancing biomechanical strength and synchronized tissue regeneration.",
+    "journal": "Acta Biomater",
+    "year": "2025"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M18",
+  "mechanism": "zebrafish heart regenerates after injury",
+  "link": "regenerative competence",
+  "family": "cross-organ",
+  "query": "zebrafish AND heart AND regeneration AND cardiomyocyte proliferation",
+  "pubmed_hits": 312,
+  "top_pmids": [
+   "20336145",
+   "35395187",
+   "12481136"
+  ],
+  "records": {
+   "20336145": {
+    "title": "Zebrafish heart regeneration occurs by cardiomyocyte dedifferentiation and proliferation.",
+    "journal": "Nature",
+    "year": "2010"
+   },
+   "35395187": {
+    "title": "A small-molecule cocktail promotes mammalian cardiomyocyte proliferation and heart regeneration.",
+    "journal": "Cell Stem Cell",
+    "year": "2022"
+   },
+   "12481136": {
+    "title": "Heart regeneration in zebrafish.",
+    "journal": "Science",
+    "year": "2002"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M19",
+  "mechanism": "hypoxia/HIF-1alpha and angiogenesis in periodontal healing",
+  "link": "vascular supply -> progenitor proliferation",
+  "family": "shared",
+  "query": "\"HIF-1\" AND (periodontal OR \"periodontal ligament\") AND (angiogenesis OR hypoxia)",
+  "pubmed_hits": 34,
+  "top_pmids": [
+   "28511093",
+   "31496921",
+   "22087807"
+  ],
+  "records": {
+   "28511093": {
+    "title": "Hypoxia-based strategies for regenerative dentistry-Views from the different dental fields.",
+    "journal": "Arch Oral Biol",
+    "year": "2017"
+   },
+   "31496921": {
+    "title": "Proteomic analysis of human periodontal ligament cells under hypoxia.",
+    "journal": "Proteome Sci",
+    "year": "2019"
+   },
+   "22087807": {
+    "title": "Lipopolysaccharide and hypoxia-induced HIF-1 activation in human gingival fibroblasts.",
+    "journal": "J Periodontol",
+    "year": "2012"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ },
+ {
+  "id": "M20",
+  "mechanism": "senolytics restore regenerative capacity in aged tissue",
+  "link": "senescent cells -> impaired repair",
+  "family": "A",
+  "query": "senolytic AND regeneration AND (stem cells OR \"tissue repair\")",
+  "pubmed_hits": 107,
+  "top_pmids": [
+   "39121846",
+   "35912854",
+   "34801671"
+  ],
+  "records": {
+   "39121846": {
+    "title": "Guidelines for minimal information on cellular senescence experimentation in\u00a0vivo.",
+    "journal": "Cell",
+    "year": "2024"
+   },
+   "35912854": {
+    "title": "Cellular senescence: a key therapeutic target in aging and diseases.",
+    "journal": "J Clin Invest",
+    "year": "2022"
+   },
+   "34801671": {
+    "title": "Osteoarthritis year in review 2021: biology.",
+    "journal": "Osteoarthritis Cartilage",
+    "year": "2022"
+   }
+  },
+  "status": "retrieved",
+  "curator_check": "pending (periodontist)"
+ }
+]

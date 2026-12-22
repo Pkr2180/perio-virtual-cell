@@ -1,0 +1,57 @@
+{
+ "flagged_cells": [
+  {
+   "env": "mechanical_stress",
+   "intervention": "early_resolution",
+   "family": "A_intrinsic",
+   "val_nll": 32.48591995239258
+  },
+  {
+   "env": "ageing",
+   "intervention": "developmental_cue",
+   "family": "B_environment",
+   "val_nll": 9.871807098388672
+  },
+  {
+   "env": "ageing",
+   "intervention": "none",
+   "family": "B_environment",
+   "val_nll": 0.9808257818222046
+  },
+  {
+   "env": "ageing",
+   "intervention": "hypoxia_relief",
+   "family": "B_environment",
+   "val_nll": 0.5616064667701721
+  },
+  {
+   "env": "fibrotic",
+   "intervention": "epithelial_barrier",
+   "family": "B_environment",
+   "val_nll": -0.10818138718605042
+  },
+  {
+   "env": "chronic",
+   "intervention": "epithelial_barrier",
+   "family": "C_coordination",
+   "val_nll": -0.3068891167640686
+  }
+ ],
+ "n_extra_sites_per_arm": 1200,
+ "original": {
+  "nll_all": -1.8209247589111328,
+  "nll_flagged_cells": -1.599326729774475,
+  "n_flagged_rows": 330
+ },
+ "targeted": {
+  "nll_all": -1.831242561340332,
+  "nll_flagged_cells": -1.8069223165512085,
+  "n_flagged_rows": 330
+ },
+ "random_control": {
+  "nll_all": -1.8057727813720703,
+  "nll_flagged_cells": -1.3421001434326172,
+  "n_flagged_rows": 330
+ },
+ "seconds": 5032.6
+}

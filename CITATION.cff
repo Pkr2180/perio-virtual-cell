@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "A pre-registered identifiability test for a virtual periodontal tissue"
+authors:
+  - family-names: Yadalam
+    given-names: Pradeep Kumar
+    orcid: "https://orcid.org/0000-0002-6653-4123"
+    affiliation: "Department of Periodontics, Saveetha Dental College and Hospitals, Saveetha Institute of Medical and Technical Sciences, Chennai, Tamil Nadu, India"
+license: MIT
+year: 2026

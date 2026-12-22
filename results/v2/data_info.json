@@ -1,0 +1,14 @@
+{
+ "sim2_sha256": "783bbaf17843b64b2c3302a9f2358b551007441f030e2f3d59b82ed698fc6982",
+ "prereg_sha256": "22a026b84bc3f5766b74ef2abbe1ffa45c6fdd67f26e0cb802912e5732f6c82f",
+ "train": {
+  "sites": 6000,
+  "runs": 324000,
+  "seconds": 4817.0
+ },
+ "val": {
+  "sites": 1200,
+  "runs": 64800,
+  "seconds": 992.4
+ }
+}

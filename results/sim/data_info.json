@@ -1,0 +1,15 @@
+{
+ "sim_sha256": "ef731c2ab8e8057a892326329da4f728ead8a94f84801de583764423e5250048",
+ "train": {
+  "file": "D:\\virtual cell\\results\\sim\\train.npz",
+  "sites": 6000,
+  "runs": 48000,
+  "seconds": 406.4
+ },
+ "val": {
+  "file": "D:\\virtual cell\\results\\sim\\val.npz",
+  "sites": 1200,
+  "runs": 9600,
+  "seconds": 73.2
+ }
+}

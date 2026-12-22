@@ -1,0 +1,182 @@
+{
+ "prereg_lock": {
+  "file": "PREREG_v2.md",
+  "sha256": "22a026b84bc3f5766b74ef2abbe1ffa45c6fdd67f26e0cb802912e5732f6c82f",
+  "locked_at": "2026-12-15T11:34:53",
+  "approved_by": "user in chat: Yes, lock and run"
+ },
+ "observer_lock": {
+  "file": "src/v2/observer2.py",
+  "sha256": "b08eec4e3b56143c7c13194ad1150ecb358cc0215f49541ac4b65807ecf2813a",
+  "locked_at": "2026-12-15T11:37:26",
+  "note": "locked before v2 learner training"
+ },
+ "KT1prime": {
+  "n": 90,
+  "accuracy_within_4": 0.3111111111111111,
+  "accuracy_any": 0.3111111111111111,
+  "confident_wrong": 0.26666666666666666,
+  "unresolved": 0.4222222222222222,
+  "mean_comparisons_to_correct": 9.155555555555555,
+  "per_family_accuracy_within_4": {
+   "A_intrinsic": 0.2,
+   "B_environment": 0.06666666666666667,
+   "C_coordination": 0.6666666666666666
+  },
+  "PASS": false,
+  "rule": ">=80% overall, >=60% each family, confident-wrong <=5%",
+  "actions_used": {
+   "none": 2,
+   "early_resolution": 15,
+   "naive_progenitors": 35,
+   "naive_matrix": 0,
+   "epithelial_barrier": 8,
+   "developmental_cue": 23,
+   "senolytic": 1,
+   "hypoxia_relief": 4,
+   "inflamed_progenitors": 33,
+   "assay_timecourse": 90,
+   "assay_markers": 90
+  }
+ },
+ "KT1b": {
+  "n": 60,
+  "correct_mixture_or_unresolved": 0.8666666666666667,
+  "confident_single_cause": 0.03333333333333333,
+  "correct_mixture": 0.6166666666666667,
+  "conclusions": {
+   "A_intrinsic": 1,
+   "B_environment": 0,
+   "C_coordination": 1,
+   "A+B": 25,
+   "A+C": 5,
+   "B+C": 13,
+   "unresolved": 15
+  },
+  "rule": "correct mixture or unresolved >=80%; confident single cause <=10%",
+  "PASS": true
+ },
+ "KT2": {
+  "eig": {
+   "n": 300,
+   "accuracy_within_4": 0.30333333333333334,
+   "accuracy_any": 0.4266666666666667,
+   "confident_wrong": 0.37666666666666665,
+   "unresolved": 0.19666666666666666,
+   "mean_comparisons_to_correct": 8.596666666666666
+  },
+  "fixed": {
+   "n": 300,
+   "accuracy_within_4": 0.04,
+   "accuracy_any": 0.36,
+   "confident_wrong": 0.4666666666666667,
+   "unresolved": 0.17333333333333334,
+   "mean_comparisons_to_correct": 10.76
+  },
+  "random": {
+   "n": 300,
+   "accuracy_within_4": 0.13333333333333333,
+   "accuracy_any": 0.38666666666666666,
+   "confident_wrong": 0.4166666666666667,
+   "unresolved": 0.19666666666666666,
+   "mean_comparisons_to_correct": 9.78
+  },
+  "eig_minus_fixed_comparisons": {
+   "mean_diff": -2.1633333333333336,
+   "ci95": [
+    -2.5533333333333332,
+    -1.7733333333333334
+   ]
+  },
+  "eig_minus_fixed_confident_wrong": {
+   "mean_diff": -0.09,
+   "ci95": [
+    -0.12674999999999997,
+    -0.05333333333333334
+   ]
+  },
+  "eig_minus_random_comparisons": {
+   "mean_diff": -1.1833333333333333,
+   "ci95": [
+    -1.48,
+    -0.88
+   ]
+  },
+  "eig_minus_random_confident_wrong": {
+   "mean_diff": -0.04,
+   "ci95": [
+    -0.07,
+    -0.013333333333333334
+   ]
+  },
+  "PASS": true,
+  "rule": "fewer comparisons AND fewer confident-wrong than fixed and random (95% CI < 0)"
+ },
+ "KT3": {
+  "post_inflammatory": {
+   "n": 30,
+   "accuracy_within_4": 0.3333333333333333,
+   "accuracy_any": 0.3333333333333333,
+   "confident_wrong": 0.23333333333333334,
+   "unresolved": 0.43333333333333335,
+   "mean_comparisons_to_correct": 8.733333333333333
+  },
+  "acute": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct": 12.0
+  },
+  "ageing": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct": 12.0
+  },
+  "fibrotic": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct": 12.0
+  },
+  "hypoxia": {
+   "n": 30,
+   "accuracy_within_4": 0.0,
+   "accuracy_any": 0.0,
+   "confident_wrong": 0.0,
+   "unresolved": 1.0,
+   "mean_comparisons_to_correct": 12.0
+  },
+  "combined": {
+   "n": 30,
+   "accuracy_within_4": 0.06666666666666667,
+   "accuracy_any": 0.06666666666666667,
+   "confident_wrong": 0.6333333333333333,
+   "unresolved": 0.3,
+   "mean_comparisons_to_correct": 11.3
+  },
+  "metabolic_dysfunction": {
+   "n": 30,
+   "accuracy_within_4": 0.03333333333333333,
+   "accuracy_any": 0.03333333333333333,
+   "confident_wrong": 0.0,
+   "unresolved": 0.9666666666666667,
+   "mean_comparisons_to_correct": 11.7
+  },
+  "chronic_wider_than_trained": {
+   "n": 30,
+   "accuracy_within_4": 0.3333333333333333,
+   "accuracy_any": 0.3333333333333333,
+   "confident_wrong": 0.5,
+   "unresolved": 0.16666666666666666,
+   "mean_comparisons_to_correct": 8.8
+  }
+ },
+ "seconds": 119.3
+}
