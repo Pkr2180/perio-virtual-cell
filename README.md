@@ -1,5 +1,15 @@
 # A pre-registered identifiability test for a virtual periodontal tissue
 
+**Question.** Can a virtual periodontal tissue explain why one site healed by repair instead of regeneration?
+
+**Answer.** No. The model named the planted cause at 31.1% of sites, against a target of 80% set in advance, and was confidently wrong at 26.7%.
+
+![Bar charts of naming accuracy and confident errors in the pre-registered tests, with the 80 percent target marked](report/figures/fig2_killtests.png)
+
+*Results of the pre-registered tests. KT1′ is the main test: the dashed line marks the 80% target. All data are simulated.*
+
+[Project page](https://pkr2180.github.io/projects/perio-virtual-cell/) · [How to cite](CITATION.cff) · [More projects](https://pkr2180.github.io/projects/)
+
 This repository holds the complete code, pre-registration, lock files and result files behind a study
 asking whether a virtual tissue can name **why** a single site healed by repair rather than
 regenerating. The short answer is that it cannot, and the pre-registration said in advance what would

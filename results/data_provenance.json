@@ -1,5 +1,5 @@
 {
- "manifest": "D:\\virtual cell\\data\\manifest.jsonl",
+ "manifest": "data/manifest.jsonl",
  "not_retrievable": [
   "PXD031905",
   "PXD030430"

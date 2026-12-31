@@ -30,7 +30,7 @@
   }
  },
  "B_rerun_v2_killtests": {
-  "rerun_folder": "F:\\cache\\tmp\\claude\\s\\250657049915\\scratchpad\\kt2_rerun",
+  "rerun_folder": "kt2_rerun",
   "identical": true,
   "n_differences": 0,
   "first": []
