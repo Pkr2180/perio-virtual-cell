@@ -95,6 +95,8 @@ DESIGN = {"1000", "1024", "4000", "1101", "1202", "160", "2026"}   # pre-registe
 norm = lambda n: n.replace("−", "").replace("-", "").rstrip(".,").replace(",", "")
 C = {}
 for doc in ["report/MANUSCRIPT.md", "report/SUPPLEMENT.md", "report/REPORT.md"]:
+    if not (ROOT / doc).exists():      # the manuscript is not distributed with the code
+        continue
     t = (ROOT / doc).read_text(encoding="utf-8")
     t2 = re.sub(r"`[^`]*`", " ", t)
     t2 = re.sub(r"PXD\d+|GSE\d+|PMID:?\s*\d+|\d{4}-\d{2}-\d{2}(T[\d:]+)?|10\.\d{4,}/\S+", " ", t2)
@@ -122,7 +124,8 @@ def check_refs():
         rows.append({"pmid": p, "title_match": round(sim, 2), "doi_match": doi_ok, "ok": sim >= 0.85 and doi_ok})
     return {"n": len(rows), "all_ok": all(x["ok"] for x in rows), "failed": [x for x in rows if not x["ok"]]}
 try:
-    out["D_references"] = check_refs()
+    if (ROOT / "report/MANUSCRIPT.md").exists():
+        out["D_references"] = check_refs()
 except Exception as e:
     out["D_references"] = {"error": repr(e)}
 

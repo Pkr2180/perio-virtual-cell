@@ -49,12 +49,12 @@ Nothing was retuned after the results were seen.
 
 | Path | What it holds |
 |---|---|
-| `src/` | simulator, learner, frozen observer, kill tests, analysis, manuscript builders |
+| `src/` | simulator, learner, frozen observer, kill tests, analysis |
 | `src/v2/` | the version 2 simulator and observer that the reported results come from |
 | `results/` | every result file, training log, lock file and provenance record |
 | `models/` | trained learner ensembles |
 | `evidence/` | the mechanism ledger: every encoded mechanism with a literature anchor |
-| `report/` | the manuscript and supplement, in Markdown and PDF, with all figures |
+| `report/figures/` | all figures and the scripts that draw them |
 | `PREREG_v2.md` | the locked pre-registration |
 
 ## Reproducing it
@@ -67,8 +67,7 @@ python -P src/check_all.py
 ```
 
 `check_all.py` verifies the lock hashes, reruns the version 2 kill tests from scratch and compares the
-output field by field with the stored results, re-resolves every number in the manuscript against its
-source file, and checks every reference against PubMed.
+output field by field with the stored results. The manuscript is not part of this repository.
 
 ## Data
 
